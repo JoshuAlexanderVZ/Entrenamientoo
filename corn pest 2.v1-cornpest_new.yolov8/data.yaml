@@ -1,0 +1,17 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+# Aqui debes poner tu tus rutas de la carpeta donde tienes almacenadas las imagentes de 
+# traing, valid y test
+
+
+nc: 3
+names: ['Armyworm', 'Asian-Corn-Borer', 'Bollworm']
+
+roboflow:
+  workspace: joshuaalexander
+  project: corn-pest-2-ayrmg
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/joshuaalexander/corn-pest-2-ayrmg/dataset/1

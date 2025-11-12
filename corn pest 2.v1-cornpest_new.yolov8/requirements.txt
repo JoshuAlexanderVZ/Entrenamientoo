@@ -1,0 +1,20 @@
+# --- Entrenamiento local YOLOv8 con NVIDIA RTX 4050 ---
+
+# Framework principal YOLOv8
+ultralytics==8.3.15
+
+# PyTorch con soporte CUDA 12.1 (recomendado para GPUs RTX 40 series)
+torch==2.1.0+cu121
+torchvision==0.16.0+cu121
+torchaudio==2.1.0+cu121
+--extra-index-url https://download.pytorch.org/whl/cu121
+
+# Librerías auxiliares
+opencv-python>=4.8.0
+numpy>=1.24.0
+pandas>=2.1.0
+Pillow>=10.0.0
+matplotlib>=3.8.0
+seaborn>=0.12.2
+PyYAML>=6.0
+tqdm>=4.66.0
